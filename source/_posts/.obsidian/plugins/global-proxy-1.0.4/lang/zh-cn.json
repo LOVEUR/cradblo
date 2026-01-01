@@ -1,0 +1,28 @@
+{
+    "manifest": {
+        "translationVersion": 1767241830845,
+        "pluginVersion": "1.0.4"
+    },
+    "description": {
+        "original": "Use network proxy throughout Obsidian according to the rules configured in this plugin.",
+        "translation": "Use network proxy throughout Obsidian according to the rules configured in this plugin."
+    },
+    "dict": {
+        "Notice('Enable proxy!')": "Notice('Enable proxy!')",
+        "Notice('Disable proxy!')": "Notice('Disable proxy!')",
+        ".setName(\"Enable proxy\")": ".setName(\"Enable proxy\")",
+        ".setName(\"Socks Proxy\")": ".setName(\"Socks Proxy\")",
+        ".setName(\"Http Proxy\")": ".setName(\"Http Proxy\")",
+        ".setName(\"Https Proxy\")": ".setName(\"Https Proxy\")",
+        ".setName(\"Plugin Tokens\")": ".setName(\"Plugin Tokens\")",
+        ".setName(\"Blacklist\")": ".setName(\"Blacklist\")",
+        ".setDesc(\"Change your proxy status\")": ".setDesc(\"Change your proxy status\")",
+        ".setDesc(\"Set up your socks proxy\")": ".setDesc(\"Set up your socks proxy\")",
+        ".setDesc(\"Set up your http proxy\")": ".setDesc(\"Set up your http proxy\")",
+        ".setDesc(\"Set up your https proxy\")": ".setDesc(\"Set up your https proxy\")",
+        ".setDesc(\"For proxy specified plugins\")": ".setDesc(\"For proxy specified plugins\")",
+        ".setDesc(\"Proxy blacklist\")": ".setDesc(\"Proxy blacklist\")",
+        ".setPlaceholder(\"<scheme>://<host>:<port>\")": ".setPlaceholder(\"<scheme>://<host>:<port>\")",
+        ".setPlaceholder(\"[URL_SCHEME://] HOSTNAME_PATTERN [:<port>]\\n. HOSTNAME_SUFFIX_PATTERN [:PORT]\\n[SCHEME://] IP_LITERAL [:PORT]\\nIP_LITERAL / PREFIX_LENGTH_IN_BITS\\n<local>\")": ".setPlaceholder(\"[URL_SCHEME://] HOSTNAME_PATTERN [:<port>]\\n. HOSTNAME_SUFFIX_PATTERN [:PORT]\\n[SCHEME://] IP_LITERAL [:PORT]\\nIP_LITERAL / PREFIX_LENGTH_IN_BITS\\n<local>\")"
+    }
+}
